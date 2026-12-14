@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-litellm
-  version: "0.64.0"
+  version: "0.64.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_litellm-${{ version }}.tar.gz
-  sha256: 99613804592cf2108efcc8f6cc03d5c144f5afd37356f069cc374b21d3b83694
+  sha256: e00cac0dbce50fa733aaef416be351c660b7059daab42a195466d6f591fe896b
 
 build:
   number: 0
